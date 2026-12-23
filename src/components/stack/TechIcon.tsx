@@ -7,6 +7,9 @@ import {
   SiNextdotjs,
   SiReact,
   SiTypescript,
+  SiPython,
+  SiFastapi,
+  SiFlutter,
   SiNodedotjs,
   SiExpress,
   SiTailwindcss,
@@ -21,6 +24,9 @@ const iconMap: Record<string, React.ComponentType<{ size?: number }>> = {
   nextdotjs: SiNextdotjs,
   react: SiReact,
   typescript: SiTypescript,
+  python: SiPython,
+  fastapi: SiFastapi,
+  flutter: SiFlutter,
   "node-dot-js": SiNodedotjs,
   express: SiExpress,
   tailwindcss: SiTailwindcss,
@@ -44,6 +50,8 @@ export function TechIcon({ technology, index }: TechIconProps) {
     <Magnetic strength={0.12}>
       <motion.div
         className="flex flex-col items-center gap-3 cursor-default"
+        title={technology.description}
+        aria-label={`${technology.name}: ${technology.description}`}
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
@@ -56,7 +64,7 @@ export function TechIcon({ technology, index }: TechIconProps) {
         >
           <Icon size={32} />
         </motion.div>
-        <span className="text-xs text-muted">{technology.name}</span>
+        <span className="text-center text-xs text-muted">{technology.name}</span>
 
 
       </motion.div>

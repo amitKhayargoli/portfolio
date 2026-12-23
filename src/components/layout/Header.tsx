@@ -33,7 +33,7 @@ export function Header() {
 
   const navLinks = [
     { label: "Projects", href: "#projects" },
-    { label: "About", href: "#about" },
+    { label: "Stack", href: "#stack" },
     // { label: "Playground", href: "#playground" },
     { label: "Contact", href: "#contact" },
   ];

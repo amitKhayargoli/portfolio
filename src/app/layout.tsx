@@ -23,6 +23,11 @@ export const metadata: Metadata = {
       "Portfolio of Amit Khayargoli, a full-stack developer building simple, functional and user-friendly digital experiences.",
     type: "website",
   },
+  icons: {
+    icon: "/favicon.svg",
+    shortcut: "/favicon.svg",
+    apple: "/favicon.svg",
+  },
 };
 
 const themeScript = `

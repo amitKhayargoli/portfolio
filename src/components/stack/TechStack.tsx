@@ -6,10 +6,11 @@ import { TechIcon } from "./TechIcon";
 
 export function TechStack() {
   return (
-    <section id="stack" className="py-6 md:py-8">
+    <section className="py-6 md:py-8">
       <div className="max-w-3xl mx-auto px-6 md:px-8">
         <motion.h2
-          className="text-xs uppercase tracking-widest text-muted mb-8"
+          id="stack"
+          className="scroll-mt-24 text-xs uppercase tracking-widest text-muted mb-8"
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-100px" }}

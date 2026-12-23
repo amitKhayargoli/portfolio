@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">AK monogram</title>
+  <desc id="desc">A geometric lime and white AK monogram on a midnight square.</desc>
+  <rect width="256" height="256" rx="56" fill="#0f172a"/>
+  <path fill="#aff33e" fill-rule="evenodd" d="M27 196 83 48h35l56 148h-34l-14-40H75l-14 40H27Zm58-70h31l-15-43-16 43Z"/>
+  <path fill="#f1f5f9" d="M145 48h32v57l42-57h38l-51 67 51 81h-38l-42-66v66h-32V48Z"/>
+</svg>
